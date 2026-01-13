@@ -1,0 +1,174 @@
+
+        /* --- Midabada iyo Variable-ka --- */
+        :root {
+            --primary: #ff007a;
+            --secondary: #7000ff;
+            --accent: #00f2ff;
+            --bg-dark: #0a0b1e;
+            --card-bg: #161b33;
+            --text-main: #ffffff;
+            --text-muted: #a0aec0;
+            --success: #00ff88;
+            --gradient: linear-gradient(135deg, #ff007a 0%, #7000ff 100%);
+        }
+
+        /* --- Qaabka Guud --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(112, 0, 255, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(255, 0, 122, 0.1) 0%, transparent 20%);
+            min-height: 100vh;
+        }
+
+        /* --- Sidebar --- */
+        #sidebar {
+            position: fixed;
+            left: -280px;
+            top: 0;
+            width: 280px;
+            height: 100%;
+            background: var(--card-bg);
+            transition: 0.3s;
+            z-index: 1000;
+            padding: 20px;
+            box-shadow: 5px 0 15px rgba(0,0,0,0.5);
+        }
+
+        #sidebar div {
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #sidebar div:hover {
+            color: var(--primary);
+            padding-left: 25px;
+        }
+
+        .menu-toggle {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1001;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* --- Header --- */
+        header {
+            background: var(--gradient);
+            padding: 4rem 1rem;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(255, 0, 122, 0.3);
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+        }
+
+        header h1 { font-size: 3rem; font-weight: 800; }
+
+        /* --- Navbar --- */
+        #navbar {
+            background: rgba(22, 27, 51, 0.8);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        #navbar button {
+            background: transparent;
+            border: 2px solid transparent;
+            color: white;
+            padding: 8px 25px;
+            cursor: pointer;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: 0.4s;
+        }
+
+        #navbar button:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* --- Content & Cards --- */
+        #view { padding: 40px 10%; }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 35px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 100%;
+            border-radius: 20px;
+            border: 3px solid var(--primary);
+        }
+
+        /* --- Forms & Inputs --- */
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            background: #050505;
+            border: 1px solid #333;
+            color: white;
+            border-radius: 8px;
+        }
+
+        /* --- Code & Output --- */
+        pre { background: #050505; padding: 20px; border-radius: 12px; border-left: 5px solid var(--accent); overflow-x: auto;}
+        code { color: var(--accent); }
+        
+        .run-btn {
+            background: var(--gradient);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .output {
+            background: #000;
+            color: var(--success);
+            border: 1px solid var(--success);
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 15px;
+            min-height: 40px;
+            white-space: pre-wrap;
+        }
+
+        footer { text-align: center; padding: 50px; background: #050505; border-top: 2px solid var(--primary); }
+  
